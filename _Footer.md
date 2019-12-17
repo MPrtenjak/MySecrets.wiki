@@ -1,2 +1,2 @@
 ***
-MySecrets – learn to JavaScript front-end development
+MySecrets – learn JavaScript front-end development with example

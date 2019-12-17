@@ -20,3 +20,7 @@ We will build a useful application:
 * using TypeScript to build a javascript library
 * using VUE for building front end app
 * using external libraries for protecting data, GUI, etc…
+
+## Application diagram
+
+[[images/my-secrets-diagram1.png]]
