@@ -51,7 +51,7 @@ Again procedure is quite simple and straightforward.
     // NOTE 4: prepare key
     var key = 'my-data/user/matjaz'
 
-    // NOTE 6: Execute write operation
+    // NOTE 5: Execute read operation
     firebase.database().ref(key).once('value')
       .then((data) => document.getElementById('info').innerHTML = JSON.stringify(data))
       .catch((err) => document.getElementById('info').innerHTML = 'Error: ' + err)
