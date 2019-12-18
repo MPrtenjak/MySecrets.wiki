@@ -19,7 +19,7 @@ Important notes:
 
 **Note 1.1:** For writing/reading data you have to reference database object
 
-**TestingFirebase/WriteData.html**
+**[TestingFirebase/WriteData.html](../../blob/master/TestingFirebase/WriteData.html)**
 ``` HTML
 <!doctype html>
 
