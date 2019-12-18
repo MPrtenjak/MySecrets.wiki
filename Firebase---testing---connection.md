@@ -28,7 +28,6 @@ By now we are ready to write some HTML/Javascript and test our new database.
 
   <!-- NOTE 1: Firebase javascript library -->
   <script src="https://www.gstatic.com/firebasejs/7.6.0/firebase-app.js"></script>
-  <script src="https://www.gstatic.com/firebasejs/7.6.0/firebase-firestore.js"></script>
 </head>
 
 <body>
