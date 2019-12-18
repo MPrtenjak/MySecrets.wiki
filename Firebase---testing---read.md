@@ -5,10 +5,10 @@ After writing it is time to read data back
 Again procedure is quite simple and straightforward.
 
 1. Connect to firebase
-2. Get database object
-3. Prepare key by wich you wil retreve data
-4. Call 'once' function (returning a promise)
-5. Wait for promise to finish and display data
+1. Get database object
+1. Prepare key by wich you will retrieve data
+1. Call 'once' function (returning a promise)
+1. Wait for promise to finish and display data
 
 **TestingFirebase/ReadData.html**
 ``` HTML
