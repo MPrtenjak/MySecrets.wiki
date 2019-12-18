@@ -16,8 +16,3 @@ Before we can access our new database we will have to connect to it so we will n
 * In 'Your apps' section select **Firebase SDK snippet** and from there you can copy **JavaScript object with Firebase connection settings**
 
 [[images/firebase/firebase-settings-2.png]]
-
-## Connection to Firebase with JavaScript
-
-By now we are ready to write some HTML/Javascript and test our new database.
-
