@@ -60,5 +60,4 @@ By now we are ready to write some HTML/Javascript and test our new database.
 
 If you open this HTML page (**TestingFirebase/Connection.html**), you will se something like:
 
-*** 
-My project name: mysecrets-969e7
+### My project name: mysecrets-969e7
