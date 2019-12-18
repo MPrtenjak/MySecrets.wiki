@@ -8,10 +8,10 @@ Procedure is quite simple and straightforward.
 2. Get database object
 3. Prepare data
 4. Prepare key for storing data
-  * Firebase realtime database is key-value database so you have to define the ky bay which data will be accessible
-  * Keys are hierarchical so there can be keys under keys
-  * Keys are separated by character '/', like users/data/names etc...
-  * You can read all about that in firebase help
+    * Firebase realtime database is key-value database so you have to define the ky bay which data will be accessible
+    * Keys are hierarchical so there can be keys under keys
+    * Keys are separated by character '/', like users/data/names etc...
+    * You can read all about that in firebase help
 6. Call set function and receiving a promise
 7. Wait for promise to finish
 
@@ -76,9 +76,9 @@ Important notes:
 </html>
 ```
 
-## Expection data
+## Review of data
 
-By opening WriteData.html you are sending data to firebase server and you can expect it in firebase console.
+By opening WriteData.html you are sending data to firebase server and after that, you can expect it in firebase console.
 
 1. Open firebase console
 2. Open your project
