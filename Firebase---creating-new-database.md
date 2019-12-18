@@ -4,9 +4,9 @@ Before using Firebase as database we will have to create a database which we wil
 
 ## Step one - Firebase home page
 
-*. Go to Firebase homepage (https://firebase.google.com/),
-*. log-in with your gmail account,
-*. select 'Create a project'
+* Go to Firebase homepage (https://firebase.google.com/),
+* log-in with your gmail account,
+* select 'Create a project'
 
 [[images/firebase/firebase-step-1.png]]
 
@@ -25,7 +25,7 @@ After selecting action 'Create a project', you will have to:
 
 Firebase projects can have different elements and database is just one of them.
 
-On top of the screen you will see your project name and there you can select to create new 'Realtime database'
+On top of the screen you will see your project name and there you can select to **create new 'Realtime database'**
 
 [[images/firebase/firebase-step-3.png]]
 [[images/firebase/firebase-step-4.png]]
