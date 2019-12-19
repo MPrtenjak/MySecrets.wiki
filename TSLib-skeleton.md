@@ -57,7 +57,7 @@ npm audit fix
 
 ### 1.2 Test empty library
 
-If we open _package.json_ we can see commands available to us:
+If we open _package.json_ we can see commands available to us (__dev__, __dev:watch__, __tslint__, __build__, __test__, __test:coverage__ and __clean__):
 
 ```javascript
   "scripts": {
