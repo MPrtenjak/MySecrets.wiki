@@ -46,3 +46,12 @@ After few seconds we will answer some questions
 
 `? Sounds good. Now, who are you?` **xxx**
 
+### 1.2 Install required modules
+
+After soures are created we have to install dependencies
+
+```node
+npm install
+npm audit fix
+```
+
