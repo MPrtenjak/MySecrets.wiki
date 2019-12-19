@@ -71,5 +71,20 @@ If we open _package.json_ we can see commands available to us (__dev__, __dev:wa
   },
 ```
 
+#### Windows problem
+
+If you are using windows operating system, there is a problem because cmd does not have __rm__ command. So there is an option to replace __rm --rf dist__ with __rd /q/s dist__, but that command will not work on linux systems.
+
+So better option is to install and use node package rimraf.
+
+```node 
+npm i rimraf -D
+```
+
+And replacing clean command with:
+
+```javascript
+  "clean": "rimraf dist"
+```
 
 
