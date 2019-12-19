@@ -55,3 +55,21 @@ npm install
 npm audit fix
 ```
 
+### 1.2 Test empty library
+
+If we open _package.json_ we can see commands available to us:
+
+```javascript
+  "scripts": {
+    "dev": "npm run tslint && tsc -m es6 --outDir dist",
+    "dev:watch": "nodemon --exec 'npm run dev || exit 1'",
+    "tslint": "tslint --project .",
+    "build": "npm run dev && uglifyjs ./dist/mysecrets.js -o ./dist/mysecrets.min.js",
+    "test": "npm run clean && jest && npm run clean",
+    "test:coverage": "npm run clean && jest --coverage && npm run clean",
+    "clean": "rm -rf dist"
+  },
+```
+
+
+
