@@ -11,7 +11,7 @@ We will build a useful application:
 * everything will be stored on-line but will be password protected
 * no secret will ever be visible outside application
 * the application will get (password protected) data from internet database, ask for a password and decode date on screen only
-* when user will change anything, data will automatically password protected and written back to the database
+* on any change, data will be automatically password protected and written back to the database
 
 ## What will we learn?
 
