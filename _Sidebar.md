@@ -7,4 +7,4 @@
     * [Write data](Firebase---testing---write)
     * [Read data](Firebase---testing---read)
 * [TypeScript Library](TypeScript-library)
-  * [Library Skeleton](TSLib-skeleton)
+  * [STEP 1: Library Skeleton](TSLib-skeleton)
