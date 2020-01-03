@@ -55,7 +55,7 @@ npm install
 npm audit fix
 ```
 
-### 1.2 inspect package.json
+### 1.3 inspect package.json
 
 If we open _package.json_ we can see commands available to us:
 * __dev__
@@ -95,3 +95,23 @@ And replacing clean command with:
 ```
 ## STEP 2: Test empty library
 
+### Another problem 
+
+If I run command:
+
+```npm
+npm test
+```
+I get errors, stating that something is missing:
+
+```npm
+  ● Test suite failed to run
+
+    TypeScript diagnostics (customize using `[jest-config].globals.ts-jest.diagnostics` option):
+    tests/tsc.test.ts:1:22 - error TS2307: Cannot find module 'child_process'.
+```
+To resolve an issue you have to install @types/node:
+
+```npm
+npm install @types/node
+```
