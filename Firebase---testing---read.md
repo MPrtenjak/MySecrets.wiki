@@ -57,7 +57,8 @@ Again procedure is quite simple and straightforward.
       .catch((err) => document.getElementById('info').innerHTML = 'Error: ' + err)
   </script>
 </body>
-</html>```
+</html>
+```
 
 After opening this html, you should see something like that
 

@@ -4,7 +4,9 @@ By now we are ready to write some HTML/Javascript and test our new database.
 
 > 1. You can download empty HTML 5 page form (https://www.sitepoint.com/a-basic-html5-template/)
 > 1. Connection to firebase is described in Firebase help: https://firebase.google.com/docs/web/setup
-> 1. The code is avliable in project subdirectory **TestingFirebase/Connection.html**
+> 1. The code is available in project subdirectory **TestingFirebase/Connection.html**
+
+## Notes in sourcecode
 
 **Note 1:** To use Firebase we need Firebase library
 

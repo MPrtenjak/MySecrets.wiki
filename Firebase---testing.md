@@ -8,7 +8,7 @@ Before we can access our new database we will have to connect to it so we will n
 
 * Log into your firebase account
 * Select your project
-* On top of the screen you will see a **project overview** and a small button you can click to select **Project settings**
+* On top of the screen you will see a **'Project overview'** and a small button you can click to select **'Project settings'**
 
 [[images/firebase/firebase-settings-1.png]]
 

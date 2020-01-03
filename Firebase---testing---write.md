@@ -8,9 +8,9 @@ Procedure is quite simple and straightforward.
 2. Get database object
 3. Prepare data
 4. Prepare key for storing data
-    * Firebase realtime database is key-value database so you have to define the ky bay which data will be accessible
+    * Firebase realtime database is key-value database so you have to define the key by which data will be accessible
     * Keys are hierarchical so there can be keys under keys
-    * Keys are separated by character '/', like users/data/names etc...
+    * Keys are separated by character '/', like *'users/data/names'* etc...
     * You can read all about that in firebase help
 6. Call set function and receiving a promise
 7. Wait for promise to finish
