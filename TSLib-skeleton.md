@@ -55,7 +55,7 @@ npm install
 npm audit fix
 ```
 
-### 1.2 Test empty library
+### 1.2 inspect package.json
 
 If we open _package.json_ we can see commands available to us:
 * __dev__
@@ -93,5 +93,5 @@ And replacing clean command with:
 ```javascript
   "clean": "rimraf dist"
 ```
-
+## STEP 2: Test empty library
 
