@@ -10,7 +10,7 @@ We will build a useful application:
 * holding secrets, mostly web page username/passwords
 * everything will be stored on-line but will be password protected
 * no secret will ever be visible outside application
-* the application will get (password protected) data from internet database, ask for a password and decode date on screen only
+* the application will get (password protected) data from internet database, ask for a password and decode data on screen only
 * on any change, data will be automatically password protected and written back to the database
 
 ## What will we learn?

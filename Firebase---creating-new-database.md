@@ -30,7 +30,7 @@ On top of the screen you will see your project name and there you can select to 
 [[images/firebase/firebase-step-3.png]]
 [[images/firebase/firebase-step-4.png]]
 
-## Step three - Defining permissions for database
+## Step four - Defining permissions for database
 
 When you develop an application it is quite common to loosen up permissions and allow "everything", so you don't have problems. And that is exactly what we will do. We will say that everyone who knows our database ID will be able to write and read from it.
 

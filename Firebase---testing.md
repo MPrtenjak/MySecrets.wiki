@@ -7,8 +7,8 @@ Currently we defined our database so everybody can access it. No login or anythi
 Before we can access our new database we will have to connect to it so we will need some sort of connection settings.
 
 * Log into your firebase account
-* Select your new project
-* On top of the screen you will see a 'project overview and a small button you can click to select **Project settings**
+* Select your project
+* On top of the screen you will see a **project overview** and a small button you can click to select **Project settings**
 
 [[images/firebase/firebase-settings-1.png]]
 
