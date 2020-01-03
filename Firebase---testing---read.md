@@ -62,4 +62,6 @@ Again procedure is quite simple and straightforward.
 
 After opening this html, you should see something like that
 
-# {"mail":"info@mnet.si","name":"Matjaz","web":"https://mnet.si"}
+```json
+{"mail":"info@mnet.si","name":"Matjaz","web":"https://mnet.si"}
+```
