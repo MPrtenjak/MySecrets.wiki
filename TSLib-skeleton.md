@@ -57,7 +57,14 @@ npm audit fix
 
 ### 1.2 Test empty library
 
-If we open _package.json_ we can see commands available to us (__dev__, __dev:watch__, __tslint__, __build__, __test__, __test:coverage__ and __clean__):
+If we open _package.json_ we can see commands available to us:
+* __dev__
+* __dev:watch__
+* __tslint__
+* __build__
+* __test__
+* __test:coverage__ and 
+* __clean__
 
 ```javascript
   "scripts": {
@@ -71,9 +78,9 @@ If we open _package.json_ we can see commands available to us (__dev__, __dev:wa
   },
 ```
 
-#### Windows problem
+#### Small problem on Windows systems
 
-If you are using windows operating system, there is a problem because cmd does not have __rm__ command. So there is an option to replace __rm --rf dist__ with __rd /q/s dist__, but that command will not work on linux systems.
+If you are using Windows operating system, there is a problem because cmd does not have __rm__ command. So there is an option to replace __rm --rf dist__ with __rd /q/s dist__, but that command will not work on linux systems.
 
 So better option is to install and use node package rimraf.
 
