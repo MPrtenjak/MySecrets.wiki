@@ -53,3 +53,36 @@ interface IEncryptingAppData {
 
 ### Task 2.2: Implementation
 
+Implementation is straight forward. 
+
+#### Encryption:
+
+1. Convert JSON to string
+2. Encode string
+
+#### Decryption
+
+1. Decrypt string to string
+2. Try to parse a decrypted string into JSON
+
+```typescript
+import Encrypting from './encrypting';
+
+export default class CryptingItems implements IEncryptingAppData {
+  public encrypt(plainMessage: IAppData, password: string): string {
+    const jsonString = JSON.stringify(plainMessage);
+
+    const crypting = new Encrypting();
+    return crypting.encrypt(jsonString, password);
+  }
+
+  public decrypt(encryptedMessage: string, password: string): IAppData {
+    const crypting = new Encrypting();
+    const val = crypting.decrypt(encryptedMessage, password);
+
+    return JSON.parse(val);
+  }
+}
+```
+
+### Task 2.3: Testing
