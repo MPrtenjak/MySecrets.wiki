@@ -17,3 +17,14 @@ npm install crypto-js @types/crypto-js
 ## Task 2: Creating functions for encrypting and decrypting data
 
 ### Subtask 2.1: Creating interfaces
+
+The interface for encrypting purpose is quite straightforward. All we need are two functions. First one - encrypting - will receive some text (string), password and will return encrypted text. The second one - decrypting - will receive encrypted text, password and will return plain text.
+
+```typescript
+
+interface IEncrypting {
+  encrypt(plainMessage: string, password: string): string;
+
+  decrypt(encryptedMessage: string, password: string): string;
+}
+```
