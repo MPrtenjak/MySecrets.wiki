@@ -10,3 +10,6 @@ Encrypting data is a tricky business and if you are not doing it right it will b
 
 For encrypting/decrypting we will use crypto-js library, so we have to add it to the library. Because we will use TypeScript it is best to also add type definitions:
 
+```npm
+npm install crypto-js @types/crypto-js
+```
