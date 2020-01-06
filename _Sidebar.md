@@ -8,3 +8,4 @@
     * [Read data](Firebase---testing---read)
 * [TypeScript Library](TypeScript-library)
   * [STEP 1: Library Skeleton](TSLib-skeleton)
+  * [STEP 2: Encryption](TSLib-encryption)
