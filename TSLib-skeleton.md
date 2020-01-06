@@ -110,8 +110,36 @@ I get errors, stating that something is missing:
     TypeScript diagnostics (customize using `[jest-config].globals.ts-jest.diagnostics` option):
     tests/tsc.test.ts:1:22 - error TS2307: Cannot find module 'child_process'.
 ```
-To resolve an issue you have to install @types/node:
+To resolve an issue I have updated some development packages and redefine npm scripts:
 
-```npm
-npm install @types/node
+#### packages
+
+```javascript
+  "devDependencies": {
+    "@types/jest": "^23.3.7",
+    "@types/node": "^13.1.2",
+    "jest": "^23.6.0",
+    "nodemon": "^1.17.5",
+    "rimraf": "^3.0.0",
+    "ts-jest": "^23.10.4",
+    "tslint": "^5.10.0",
+    "typescript": "^3.7.4",
+    "uglify-js": "^3.4.9"
+  },
+```
+
+#### scripts
+
+```javascript
+  "scripts": {
+    "dev": "npm run tslint && tsc",
+    "dev:watch": "nodemon --exec 'npm run dev || exit 1'",
+    "tslint": "tslint --project .",
+    "build": "npm run clean && npm run dev",
+    "test": "jest src",
+    "test:coverage": "jest src --coverage",
+    "test-all": "npm run clean && jest && npm run clean",
+    "test-all:coverage": "npm run clean && jest --coverage && npm run clean",
+    "clean": "rimraf dist"
+  },
 ```
