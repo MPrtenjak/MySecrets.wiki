@@ -44,7 +44,7 @@ export default class Encrypting implements IEncrypting {
 }
 ```
 
-### Subtask 2.2: Creating tests
+### Subtask 2.3: Creating test
 
 Now it is time to create a test and expect it to fail.
 
@@ -69,3 +69,7 @@ describe('encrypting test', () => {
   });
 });
 ```
+
+### Subtask 2.4: Writing real code for encrypting/decrypting
+
+As we are using crypto-js library we can just use some bulletproof code:
