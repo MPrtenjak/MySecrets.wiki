@@ -21,10 +21,51 @@ npm install crypto-js @types/crypto-js
 The interface for encrypting purpose is quite straightforward. All we need are two functions. First one - encrypting - will receive some text (string), password and will return encrypted text. The second one - decrypting - will receive encrypted text, password and will return plain text.
 
 ```typescript
-
 interface IEncrypting {
   encrypt(plainMessage: string, password: string): string;
 
   decrypt(encryptedMessage: string, password: string): string;
 }
+```
+
+### Subtask 2.2: Creating class
+
+Now that we have an interface, we can create corresponding class implementing this interface.
+
+```typescript
+export default class Encrypting implements IEncrypting {
+  public encrypt(plainMessage: string, password: string): string {
+    throw new Error('Method not implemented.');
+  }
+
+  public decrypt(encryptedMessage: string, password: string): string {
+    throw new Error('Method not implemented.');
+  }
+}
+```
+
+### Subtask 2.2: Creating tests
+
+Now it is time to create a test and expect it to fail.
+
+> NOTE: This is not a tutorial about [TDD](https://en.wikipedia.org/wiki/Test-driven_development), so from now on I will not explain the whole development process but just explain the code.
+
+```typescript
+import 'jest';
+
+import Encrypting from './Encrypting';
+
+describe('encrypting test', () => {
+  test('basic test', () => {
+    const plainText = 'thi is some text';
+    const password = 'this is password';
+
+    const encrypting = new Encrypting();
+
+    const encryptedText = encrypting.encrypt(plainText, password)
+    const result = encrypting.decrypt(encryptedText, password);
+
+    expect(result).toBe(plainText);
+  });
+});
 ```
