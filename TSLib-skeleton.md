@@ -6,7 +6,7 @@ To build our library and application we will need some JavaScript tools and edit
   * [node](https://nodejs.org/en/)
   * [npm](https://www.npmjs.com/)
 
-## STEP 1: Create TypeScript Library
+## TASK 1: Create TypeScript Library
 
 > The source of this step is in sub-folder [TSLib/Step1](../../blob/master/TSLib/Step1)
 
@@ -63,7 +63,7 @@ If we open _package.json_ we can see commands available to us:
 * __tslint__
 * __build__
 * __test__
-* __test:coverage__ and 
+* __test:coverage__ and
 * __clean__
 
 ```javascript
@@ -84,7 +84,7 @@ If you are using Windows operating system, there is a problem because cmd does n
 
 So better option is to install and use node package rimraf.
 
-```node 
+```node
 npm i rimraf -D
 ```
 
@@ -93,9 +93,9 @@ And replacing clean command with:
 ```javascript
   "clean": "rimraf dist"
 ```
-## STEP 2: First test empty library
+## TASK 2: First test empty library
 
-### Another problem 
+### Another problem
 
 If I run command:
 
@@ -144,7 +144,7 @@ To resolve an issue I have updated some development packages and redefine npm sc
   },
 ```
 
-## STEP 3: Test empty library
+## TASK 3: Test empty library
 
 Now you can test all scripts and they should work:
 
