@@ -4,7 +4,7 @@
 
 When we will write the final application, we will not use just some strings but a more complex structure.
 
-## APP data
+## Task 1: Application data
 
 The user of our application will have a user interface where he/she will be able to enter: webpage, user name, password and some optional notes. 
 
@@ -29,3 +29,15 @@ interface IAppItem {
   trash: IWebPageData[];
 }
 ```
+
+## Task 2: Encryption application data
+
+We have written functions for encrypting string, but now we have to extend that functions to encrypt real application data.
+
+As we are using JavaScript it is quite common to use JSON as data representation. So we can stringify JSON object and encrypt it with function for encrypting strings.
+
+But not only that. When we try to decrypt a string we will be able to detect if the user gave the correct password. If the password will not be correct we will decrypt a string into something that is not JSON or not be able to decrypt string at all.
+
+### Task 2.1: Interface
+
+Again we will write an interface for functions:
