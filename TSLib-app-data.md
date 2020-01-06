@@ -24,7 +24,7 @@ But one web page will not be enough. We will have to implement an array of web p
 So we will have some array of active web page info and an array of deleted web page info:
 
 ```typescript
-interface IAppItem {
+interface IAppData {
   pages: IWebPageData[];
   trash: IWebPageData[];
 }
@@ -40,4 +40,16 @@ But not only that. When we try to decrypt a string we will be able to detect if 
 
 ### Task 2.1: Interface
 
-Again we will write an interface for functions:
+And again we have a function - encrypt - expecting application data, password returning an encrypted string. On the other hand, there is a function expecting encrypted string and returning application data.
+
+```typescript
+
+interface IEncryptingAppData {
+  encrypt(plainMessage: IAppData, password: string): string;
+
+  decrypt(encryptedMessage: string, password: string): IAppData;
+}
+```
+
+### Task 2.2: Implementation
+
