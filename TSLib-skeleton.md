@@ -93,7 +93,7 @@ And replacing clean command with:
 ```javascript
   "clean": "rimraf dist"
 ```
-## STEP 2: Test empty library
+## STEP 2: First test empty library
 
 ### Another problem 
 
@@ -142,4 +142,19 @@ To resolve an issue I have updated some development packages and redefine npm sc
     "test-all:coverage": "npm run clean && jest --coverage && npm run clean",
     "clean": "rimraf dist"
   },
+```
+
+## STEP 3: Test empty library
+
+Now you can test all scripts and they should work:
+
+```node
+npm run dev
+npm run tslint
+npm run build
+npm run test
+npm run test:coverage
+npm run test-all
+npm run test-all:coverage
+npm run clean
 ```
