@@ -10,3 +10,4 @@
   * [STEP 1: Library Skeleton](TSLib-skeleton)
   * [STEP 2: Encryption](TSLib-encryption)
   * [STEP 3: Application data](TSLib-app-data)
+  * [STEP 4: Database](TSLib-database)
