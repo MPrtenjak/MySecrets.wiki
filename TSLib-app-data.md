@@ -4,7 +4,7 @@
 
 When we will write the final application, we will not use just some strings but a more complex structure.
 
-## Task 1: Application data
+## Task 1: Interfaces
 
 The user of our application will have a user interface where he/she will be able to enter: webpage, user name, password and some optional notes. 
 
