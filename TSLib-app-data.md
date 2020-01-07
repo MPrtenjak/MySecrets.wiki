@@ -30,7 +30,7 @@ interface IAppData {
 }
 ```
 
-## Task 2: Encryption application data
+## Task 2: Encrypt application data
 
 We have written functions for encrypting string, but now we have to extend that functions to encrypt real application data.
 
