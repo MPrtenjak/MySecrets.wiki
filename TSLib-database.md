@@ -15,3 +15,11 @@ npm install firebase
 ## Task 2: Interfaces
 
 First, we will define an interface for database access. The interface is quite straightforward. We have a function save, that saves item to database and we have another function load, that extracts data from the database.
+
+```typescript
+
+interface IDatabase {
+  save(data: IAppData): Promise<void>;
+  load(): Promise<IAppData>;
+}
+```
