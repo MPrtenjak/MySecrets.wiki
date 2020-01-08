@@ -25,7 +25,7 @@ interface IAutentication {
 
 In the background, whole processing will go through the authentication object in Firebase, names auth().
 
-**[TestingFirebase/Authentication.html](../../blob/master/TestingFirebase/Authentication.html)**
+**[TestingFirebase/Authentication.html](../blob/master/TestingFirebase/Authentication.html)**
 ``` HTML
 <!doctype html>
 
