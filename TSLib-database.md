@@ -1,4 +1,4 @@
-# TypeScript Library - Application data
+# TypeScript Library - Database
 
 ### Purpose
 
