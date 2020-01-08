@@ -25,6 +25,8 @@ interface IAutentication {
 
 In the background, whole processing will go through the authentication object in Firebase, names auth().
 
+Here is a basic HTML page that implements authentication with Firebase. *If you will test this code, jo must run this HTML page from the webserver. It will not work if you open it through the filesystem.*
+
 **[TestingFirebase/Authentication.html](../blob/master/TestingFirebase/Authentication.html)**
 ``` HTML
 <!doctype html>
