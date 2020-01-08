@@ -11,3 +11,4 @@
   * [STEP 2: Encryption](TSLib-encryption)
   * [STEP 3: Application data](TSLib-app-data)
   * [STEP 4: Database](TSLib-database)
+    * [STEP 4.1: Authentication](TSLib-database-authentication)
