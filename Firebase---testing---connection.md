@@ -16,7 +16,7 @@ By now we are ready to write some HTML/Javascript and test our new database.
 
 **Note 4:** On successful connect, we can get some project info
 
-**[TestingFirebase/Connection.html](../../blob/master/TestingFirebase/Connection.html)**
+**[TestingFirebase/Connection.html](../blob/master/TestingFirebase/Connection.html)**
 ``` HTML
 <!doctype html>
 

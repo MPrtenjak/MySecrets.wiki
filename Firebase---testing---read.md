@@ -10,7 +10,7 @@ Again procedure is quite simple and straightforward.
 1. Call 'once' function (returning a promise)
 1. Wait for promise to finish and display data
 
-**[TestingFirebase/ReadData.html](../../blob/master/TestingFirebase/ReadData.html)**
+**[TestingFirebase/ReadData.html](../blob/master/TestingFirebase/ReadData.html)**
 ``` HTML
 <!doctype html>
 

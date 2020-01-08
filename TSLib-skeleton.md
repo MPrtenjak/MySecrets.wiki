@@ -8,7 +8,7 @@ To build our library and application we will need some JavaScript tools and edit
 
 ## TASK 1: Create TypeScript Library
 
-> The source of this step is in sub-folder [TSLib/Step1](../../blob/master/TSLib/Step1)
+> The source of this step is in sub-folder [TSLib/Step1](../blob/master/TSLib/Step1)
 
 As the base of our library we will use npm package simply called '[Create TypeScript Library](https://www.npmjs.com/package/create-typescript-library)'.
 
