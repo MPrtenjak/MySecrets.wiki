@@ -4,4 +4,19 @@
 
 Until now, we haven't yet discussed authentication, but our application will need some sort of authentication. Users will have to login into the application and we will not just let anyone use our app.
 
-It turns out, that we can just use Firebase and google infrastructure to authenticate the user with his Gmail account.
+It turns out, that we can just use Firebase and Google infrastructure to authenticate the user with his Gmail account.
+
+Not only that, Google/Firebase has even corresponding Gmail login screens which can be accessed as a redirect page or as a popup.
+
+## TASK 1: Interface
+
+Interface for authentication is easy. We need two functions, login and logout. Both returning a promise with boolean value about successful action.
+
+```typescript
+
+interface IAutentication {
+  login(): Promise<boolean>;
+
+  logout(): Promise<boolean>;
+}
+```
