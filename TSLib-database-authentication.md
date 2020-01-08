@@ -20,3 +20,7 @@ interface IAutentication {
   logout(): Promise<boolean>;
 }
 ```
+
+## TASK 2: Create a class that implements this interface
+
+In the background, whole processing will go through the authentication object in Firebase, names auth().
