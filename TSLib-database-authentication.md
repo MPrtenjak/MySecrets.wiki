@@ -96,3 +96,5 @@ Here is a basic HTML page that implements authentication with Firebase. *If you 
 </body>
 </html>
 ```
+
+With that knowledge is quite easy to create a class that implements authentication.
