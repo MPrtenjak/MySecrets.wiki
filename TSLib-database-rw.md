@@ -26,3 +26,12 @@ interface IDatabase {
 }
 ```
 
+## TASK 2: Implementation
+
+This class is a little bit bigger so I will explain its functions.
+
+### Helper Function: _checkSaveLoadRequirements
+
+Before we even contact Firebase we need to check if a user is logged on and e7she has set passphrase.
+
+### Helper Property: __dbRoute
