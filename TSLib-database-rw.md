@@ -49,8 +49,12 @@ interface ISettings {
 
 This class is a little bit bigger so I will explain its functions.
 
-### Helper Function: _checkSaveLoadRequirements
+### Helper Function: *_checkSaveLoadRequirements*
 
-Before we even contact Firebase we need to check if a user is logged on and e7she has set passphrase.
+Before we even contact Firebase we need to check if a user is logged on and e7she has set a passphrase.
 
-### Helper Property: __dbRoute
+### Helper Property: *__dbRoute*
+
+As I have explained before, we need a hierarchy in our database. So we need some sort of property that will set the position of user data in a database.
+
+Hierarchy is quite arbitrary, so I have selected two step **root/user-id**
