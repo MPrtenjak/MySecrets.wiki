@@ -98,3 +98,21 @@ Here is a basic HTML page that implements authentication with Firebase. *If you 
 ```
 
 With that knowledge is quite easy to create a class that implements authentication.
+
+## TASK 3: Update settings
+
+For authentication, we will need some more settings. 
+
+One of them is language code because Google can show Login screen in different languages, so it is good that we have some sort of mechanism to select language.
+
+The other setting so not so obvious. But it is useful to be able to detect login/logout events. Especially detecting logouts is quite useful. It is easy to react on login because login is initiated by some user action in our system. But logout can be triggered outside our app.   
+
+Luckily Firebase has a callback function that is triggered on any login/logout activity, so we can hook on that and we can prepare a setting with a user-defined function that implements login/logout logic.
+
+```typescript
+interface ISettings {
+  firebaseConfig: object;
+  languageCode: string;
+  onAuthChange(user: string | null): void;
+}
+```
