@@ -25,8 +25,27 @@ interface IDatabase {
   checkPassphrase(passphrase: string): Promise<boolean>;
 }
 ```
+## TASK 2: Update settings
 
-## TASK 2: Implementation
+We have already established, that for settings we need:
+* Firebase connection (*firebaseConfig*)
+* Language code for displaying correct login screen (*languageCode*)
+* Callback function to detect login/logout, especially latter (*onAuthChange*)
+
+But as we have learned in the first chapter (describing Firebase), we are dealing with nosql database and we need some sort of hierarchy. We need a root key under which all data will be saved (*firebaseRoot*).
+
+With that in mind, we now have another property in our settings interface:
+
+```typescript
+interface ISettings {
+  firebaseConfig: object;
+  firebaseRoot: string;
+  languageCode: string;
+  onAuthChange(user: string | null): void;
+}
+```
+
+## TASK 3: Implementation
 
 This class is a little bit bigger so I will explain its functions.
 
