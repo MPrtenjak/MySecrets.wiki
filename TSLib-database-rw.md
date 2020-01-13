@@ -51,10 +51,150 @@ This class is a little bit bigger so I will explain its functions.
 
 ### Helper Function: *_checkSaveLoadRequirements*
 
-Before we even contact Firebase we need to check if a user is logged on and e7she has set a passphrase.
+Before we even contact Firebase we need to check if a user is logged on and he/she has set a passphrase.
 
 ### Helper Property: *__dbRoute*
 
 As I have explained before, we need a hierarchy in our database. So we need some sort of property that will set the position of user data in a database.
 
 Hierarchy is quite arbitrary, so I have selected two step **root/user-id**
+
+### Helper Function: *_readFromDB*
+
+As you will see, we will need a read function in three different places:
+  * Obviously we will need to read data from DB when user will want to see it
+  * Also, when we will check if we got new user we will also need to check if we can read data
+  * And the last one is when we will check the password. Password is checked by trying to read and decode data
+
+To satisfy all these different needs function to return an object with different properties:
+  * *empty* ~ if data is empty
+  * *lastWriteTime* ~ the time that data was written
+  * *data* ~ data itself
+
+### Constructor
+
+Just accepts settings and initialize Firebase.
+
+### Function: *save*
+
+## Code
+
+```typescript
+import * as Firebase from 'firebase/app';
+import 'firebase/auth';
+import 'firebase/database';
+
+import AppData from './app-data';
+import EncryptingAppData from './encrypting-app-data';
+
+export default class Database implements IDatabase {
+  private settings: ISettings;
+  private passphrase: string | undefined;
+
+  private encrypting = new EncryptingAppData();
+
+  constructor(settings: ISettings) {
+    this.settings = settings;
+
+    Firebase.initializeApp(this.settings.firebaseConfig);
+  }
+
+  public save(data: IAppData): Promise<void> {
+    try {
+      this._checkSaveLoadRequirements();
+    } catch (err) {
+      console.error(err);
+      return Promise.reject(err);
+    }
+
+    const curentTime = new Date().toISOString();
+    const databaseValue = {
+      version: '1.0',
+      lastWriteTime: curentTime,
+      data: this.encrypting.encrypt(data, String(this.passphrase)),
+    };
+
+    return Firebase.database().ref(this.__dbRoute).set(databaseValue);
+  }
+
+  public load(): Promise<IAppData> {
+    try {
+      this._checkSaveLoadRequirements();
+    } catch (err) {
+      console.error(err);
+      return Promise.reject(err);
+    }
+
+    return this._readFromDB(true, this.passphrase)
+      .then(({ data }) => Promise.resolve(data))
+      .catch((err) => {
+        console.error(err);
+        return Promise.reject(err);
+      });
+  }
+
+  public isNewUser(): Promise<boolean> {
+    return this._readFromDB(false)
+      .then((empty) => Promise.resolve(empty))
+      .catch((err) => {
+        console.error(err);
+        return Promise.resolve(false);
+      });
+  }
+
+  public setPassphrase(passphrase: string): Promise<boolean> {
+    this.passphrase = passphrase;
+    return Promise.reject(true);
+  }
+
+  public checkPassphrase(passphrase: string): Promise<boolean> {
+    return this._readFromDB(true, passphrase)
+      .then(() => Promise.resolve(true))
+      .catch((err) => {
+        console.error(err);
+        return Promise.resolve(false);
+      });
+  }
+
+  private get __dbRoute() {
+    if (Firebase.auth().currentUser) {
+      return `/${this.settings.firebaseRoot}/${Firebase.auth().currentUser?.uid}`;
+    }
+  }
+
+  private _checkSaveLoadRequirements() {
+    if (!Firebase.auth().currentUser) {
+      throw new Error('USER_NOT_LOGGED_IN');
+    }
+
+    if (!this.passphrase) {
+      throw new Error('PASSPHRASE_NOT_SET');
+    }
+  }
+
+  private _readFromDB(decode: boolean, passphrase?: string): Promise<any> {
+    return new Promise((resolve, reject) => {
+      return Firebase.database().ref(this.__dbRoute).once('value')
+        .then((snapshot) => {
+          const snapshotValue = snapshot.val();
+          const result = {
+            empty: !snapshotValue,
+            lastWriteTime: snapshotValue?.lastWriteTime,
+            data: new AppData(),
+          };
+
+          if (decode) {
+            try {
+              result.data = this.encrypting.decrypt(snapshotValue.data, String(passphrase));
+            } catch (err) {
+              reject(err);
+            }
+          }
+
+          resolve(result);
+        });
+    });
+  }
+}
+```
+
