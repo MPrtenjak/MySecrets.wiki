@@ -80,11 +80,12 @@ Just accepts settings and initialize Firebase.
 * Checks requirements
 * Encrypt and save data under **root/user-id** key
 
-### Function: *save*
+### Function: *load*
 
 * Checks requirements
-* Encrypt and save data under **root/user-id** key
+* Decrypt and load data
 
+The rest of the code is quite self-explanatory
 
 ## Code
 
