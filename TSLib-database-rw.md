@@ -77,6 +77,15 @@ Just accepts settings and initialize Firebase.
 
 ### Function: *save*
 
+* Checks requirements
+* Encrypt and save data under **root/user-id** key
+
+### Function: *save*
+
+* Checks requirements
+* Encrypt and save data under **root/user-id** key
+
+
 ## Code
 
 ```typescript
