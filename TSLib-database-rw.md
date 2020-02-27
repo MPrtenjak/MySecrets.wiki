@@ -6,12 +6,12 @@ Well :), the purpose is quite obvious. If we want to persist data we have to sav
 
 ## Task 1: Interfaces
 
-First, we will define an interface for database access. The interface is quite straightforward. We have a function save, that saves item to database and we have another function load, that extracts data from the database.
+First, we will define an interface for database access. The interface is quite straightforward. We have a function _save_, that saves item to database and we have another function _load_, that extracts data from the database.
 
-But that is not all. We want our app to have an additional passphrase with which application will encrypt data before save and of course, decrypt data on load.
+But that is not all. We want to encrypt data before save and of course, decrypt data on load.
 
 So we will need:
-* Function to detect if we have a new user. A new user is nay user that has no data in a database. That user will have to set an initial passphrase.
+* Function to detect if we have a new user. A new user is any user that has no data in a database. That user will have to set an initial passphrase.
 * Then we will, of course, need a function that will set a passphrase.
 * And lastly we will need a function that will check if the passphrase is valid. The procedure is straight-forward. All we need to do is to read user data and decrypt it with a given passphrase. If we get valid data, then it is ok, else it is not valid passphrase.
 
@@ -66,7 +66,7 @@ As you will see, we will need a read function in three different places:
   * Also, when we will check if we got new user we will also need to check if we can read data
   * And the last one is when we will check the password. Password is checked by trying to read and decode data
 
-To satisfy all these different needs function to return an object with different properties:
+To satisfy all these different needs, we will have a function returning an object with different properties:
   * *empty* ~ if data is empty
   * *lastWriteTime* ~ the time that data was written
   * *data* ~ data itself
